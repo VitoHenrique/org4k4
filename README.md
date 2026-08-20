@@ -19,7 +19,7 @@ Todos os dados presentes no código correspondem com exatidão aos registros pú
 | **Atividade Principal (CNAE)** | 7319-0/02 — Promoção de vendas |
 | **Endereço Comercial** | Rua Anacleto de Medeiros, 70, Vila Arco Iris, São Paulo — SP, CEP 04852-750 |
 | **E-mail Oficial** | 4k4bybussines@gmail.com |
-| **Telefone / WhatsApp** | (11) 99825-0264 (`https://wa.me/5511998250264`) |
+| **Telefone / WhatsApp** | (11) 96364-0794 (`https://wa.me/5511963640794`) |
 
 ---
 
@@ -135,7 +135,7 @@ Antes de iniciar campanhas ou análises de verificação, confirme todos os iten
 - [x] **CNPJ em Texto Selecionável:** O CNPJ é exibido em texto legível por robôs e humanos (com botão de cópia fácil).
 - [x] **Páginas Legais Ativas:** Links para `/politica-de-privacidade.html`, `/termos-de-uso.html` e `/contato.html` funcionando perfeitamente no rodapé e no cabeçalho.
 - [x] **Consentimento LGPD:** Formulário contém caixa de seleção obrigatória vinculando o aceite à Política de Privacidade.
-- [x] **Canais de Contato Testados:** E-mail `4k4bybussines@gmail.com` e link do WhatsApp `https://wa.me/5511998250264` configurados e funcionais.
+- [x] **Canais de Contato Testados:** E-mail `4k4bybussines@gmail.com` e link do WhatsApp `https://wa.me/5511963640794` configurados e funcionais.
 - [x] **SEO e Metatags:** Open Graph, Twitter Cards, `sitemap.xml` e `robots.txt` devidamente configurados.
 - [x] **Acessibilidade e Usabilidade:** Testado com teclado, contraste de cores e design 100% responsivo para celulares e desktops.
 - [x] **Sem Promessas Irreais:** Nenhum conteúdo enganoso, promessa de retorno financeiro, selos falsos ou depoimentos inventados.
