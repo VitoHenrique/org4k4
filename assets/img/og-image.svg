@@ -1,78 +1,44 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1329" />
-      <stop offset="50%" stop-color="#0f172a" />
-      <stop offset="100%" stop-color="#1e293b" />
-    </linearGradient>
-    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="rgba(255,255,255,0.06)" />
-      <stop offset="100%" stop-color="rgba(255,255,255,0.02)" />
-    </linearGradient>
-    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3b82f6" />
-      <stop offset="100%" stop-color="#60a5fa" />
+      <stop offset="0%" stop-color="#0B0D0F" />
+      <stop offset="100%" stop-color="#12161A" />
     </linearGradient>
   </defs>
 
-  <!-- Background -->
+  <!-- Fundo Escuro -->
   <rect width="1200" height="630" fill="url(#bgGrad)" />
 
-  <!-- Subtle geometric grid pattern lines -->
-  <g stroke="rgba(255,255,255,0.03)" stroke-width="1">
-    <line x1="100" y1="0" x2="100" y2="630" />
-    <line x1="300" y1="0" x2="300" y2="630" />
-    <line x1="500" y1="0" x2="500" y2="630" />
-    <line x1="700" y1="0" x2="700" y2="630" />
-    <line x1="900" y1="0" x2="900" y2="630" />
-    <line x1="1100" y1="0" x2="1100" y2="630" />
-    <line x1="0" y1="100" x2="1200" y2="100" />
-    <line x1="0" y1="250" x2="1200" y2="250" />
-    <line x1="0" y1="400" x2="1200" y2="400" />
-    <line x1="0" y1="550" x2="1200" y2="550" />
+  <!-- Borda Editorial Fina -->
+  <rect x="40" y="40" width="1120" height="550" rx="16" fill="none" stroke="rgba(242, 240, 233, 0.1)" stroke-width="1.5" />
+
+  <!-- Topo -->
+  <g transform="translate(100, 100)">
+    <text x="0" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#C7F36B" letter-spacing="2">PROMOÇÃO DE VENDAS · CNAE 7319-0/02</text>
   </g>
 
-  <!-- Glowing accent orb -->
-  <circle cx="1050" cy="150" r="280" fill="#2563eb" opacity="0.15" filter="blur(80px)" />
-  <circle cx="150" cy="500" r="200" fill="#3b82f6" opacity="0.1" filter="blur(60px)" />
-
-  <!-- Main Card Container -->
-  <rect x="80" y="80" width="1040" height="470" rx="24" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
-
-  <!-- Brand Badge -->
-  <g transform="translate(140, 140)">
-    <rect width="180" height="46" rx="23" fill="rgba(37,99,235,0.2)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5" />
-    <circle cx="24" cy="23" r="6" fill="#60a5fa" />
-    <text x="42" y="29" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#93c5fd" letter-spacing="1.5">SITE OFICIAL</text>
-  </g>
-
-  <!-- Company Title -->
-  <text x="140" y="260" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="68" font-weight="900" fill="#ffffff" letter-spacing="-1">
-    ORG 4K4
-  </text>
-
-  <!-- Tagline -->
-  <text x="140" y="325" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="500" fill="#cbd5e1">
-    Conectamos marcas, ofertas e oportunidades de venda.
-  </text>
-
-  <!-- Subtitle / CNAE -->
-  <text x="140" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400" fill="#94a3b8">
-    Atuação em Promoção de Vendas (CNAE 7319-0/02) • Comunicação Comercial Profissional
-  </text>
-
-  <!-- Bottom Details Bar -->
-  <line x1="140" y1="425" x2="1060" y2="425" stroke="rgba(255,255,255,0.1)" stroke-width="1" />
-
-  <g transform="translate(140, 460)">
-    <!-- CNPJ Text -->
-    <text x="0" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">
-      CNPJ: <tspan font-weight="400" fill="#94a3b8">68.271.537/0001-20</tspan>
+  <!-- Wordmark & Headline -->
+  <g transform="translate(100, 220)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="64" font-weight="900" fill="#F2F0E9" letter-spacing="-1">
+      ORG <tspan fill="#C7F36B">4K4</tspan>
     </text>
 
-    <!-- Razao Social -->
-    <text x="320" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600" fill="#e2e8f0">
-      Razão Social: <tspan font-weight="400" fill="#94a3b8">68.271.537 ROBERT COSTA VICENTE DA SILVA</tspan>
+    <text x="0" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="32" font-weight="600" fill="#F2F0E9" letter-spacing="-0.5">
+      Promoção de vendas, com clareza de ponta a ponta.
+    </text>
+
+    <text x="0" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400" fill="#9CA3A8">
+      Apoio a marcas e negócios na divulgação de ofertas, campanhas e oportunidades comerciais.
+    </text>
+  </g>
+
+  <!-- Linha divisória -->
+  <line x1="100" y1="460" x2="1100" y2="460" stroke="rgba(242, 240, 233, 0.08)" stroke-width="1" />
+
+  <!-- Dados Técnicos Inferiores -->
+  <g transform="translate(100, 510)">
+    <text x="0" y="0" font-family="ui-monospace, monospace" font-size="15" fill="#687076">
+      São Paulo / SP · Razão Social: <tspan fill="#9CA3A8">68.271.537 ROBERT COSTA VICENTE DA SILVA</tspan> · CNPJ: <tspan fill="#C7F36B">68.271.537/0001-20</tspan>
     </text>
   </g>
 </svg>
